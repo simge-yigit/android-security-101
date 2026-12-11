@@ -1,4 +1,4 @@
-# 🔐 Android Application Security 101 - ESCAPE.APK Lab
+# Android Application Security 101 
 
 ![ESCAPE.APK oyun ekranı](screenshots/escape-apk-oyun-ekrani.png)
 
@@ -6,7 +6,7 @@
 
 ## 📖 Hakkında
 
-Bu repo, Android uygulama güvenliğine başlamak isteyenler için hazırlanmıştır. İçinde **ders notu**, öğrendiklerinizi denemeniz için bir **lab uygulaması** ve lab'ın adım adım **çözümü (writeup)** bulunur. Önce notları okumanız, sonra lab'ı kendi başınıza çözmeye çalışmanız, takıldığınız yerde de writeup'a bakmanız öneririm.
+Bu repo, Android uygulama güvenliğine başlamak isteyenler için hazırlanmıştır. İçinde **ders notu**, öğrendiklerinizi denemeniz için bir **lab uygulaması** ve lab'ın adım adım **çözümü** bulunur. Önce notları okumanız, sonra lab'ı kendi başınıza çözmeye çalışmanız, takıldığınız yerde de writeup'a bakmanız öneririm.
 
 ### 📘 Ders Notu: *Android Application Security 101*
 
@@ -26,11 +26,11 @@ Bu repo, Android uygulama güvenliğine başlamak isteyenler için hazırlanmı�
 
 `ESCAPE.APK`, bir "escape room" oyunu kılığına girmiş, intentionally vulnerable bir eğitim uygulamasıdır. Oyuncu bir laboratuvarda mahsur kalmış "Zero" adlı karakterdir; her oda, gerçek bir Android güvenlik kavramını öğreten bir bulmacadır. Oyunu "oyun içinden" bitirmek mümkün değildir - ilerlemek için APK'yı **dışarıdan** analiz etmek ve `adb` ile komut göndermek gerekir.
 
-### 🧩 Writeup
+###  Writeup
 
 [`WRITEUP.md`](WRITEUP.md), lab'ın oda oda çözümünü içerir. Manifest üzerinden saldırı yüzeyinin nasıl çıkarıldığını, her flag parçasının hangi zafiyetle elde edildiğini, OWASP Mobile Top 10 eşleştirmelerini ve gerçek dünyada bu açıkların nasıl kapatılacağına dair önerileri bulabilirsiniz.
 
-## 📂 Repo Yapısı
+##  Repo Yapısı
 
 ```
 .
@@ -39,12 +39,11 @@ Bu repo, Android uygulama güvenliğine başlamak isteyenler için hazırlanmı�
 ├── ders-notu/
 │   └── siber-kita-ders-notu-4-android-security-101.pdf
 ├── lab/
-│   └── ESCAPE.apk                 # Eğitim amaçlı, bilerek açıklı uygulama
+│   └── ESCAPE.apk                 
 └── screenshots/
     └── escape-apk-oyun-ekrani.png
 ```
 
-## 🎯 Öğrenme Hedefleri
 
 | Konu | Lab'daki karşılığı |
 |------|--------------------|
@@ -59,9 +58,9 @@ Bu repo, Android uygulama güvenliğine başlamak isteyenler için hazırlanmı�
 - JDK 17+ (`apktool` ve `jadx` için)
 - [`apktool`](https://apktool.org/), [`jadx`](https://github.com/skylot/jadx)
 - `adb` (Android Platform Tools)
-- Android emülatör ya da test için ayrılmış bir cihaz (**kişisel telefonunuzu kullanmayın**)
+- Android emülatör ya da test için ayrılmış bir cihaz 
 
-## 🚀 Başlangıç
+## Başlangıç
 
 ```bash
 git clone https://github.com/simge-yigit/android-security-101-escape-apk.git
@@ -77,7 +76,7 @@ jadx -d jadx-out lab/ESCAPE.apk
 
 Hedef üç flag parçasını toplayıp `FLAG{...}` biçimindeki ana bayrağı birleştirmek.
 
-## 🧩 Çözüm
+##  Çözüm
 
 Önce kendiniz deneyin. Takılırsanız çözüm burada: **[WRITEUP.md](WRITEUP.md)** 
 
